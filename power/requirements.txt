@@ -1,0 +1,17 @@
+# Core Dependencies
+langchain==0.1.0
+langchain-community==0.0.10
+chromadb==0.4.22
+pandas==2.1.4
+plotly==5.18.0
+streamlit==1.29.0
+
+# Additional utilities
+python-docx==1.1.0
+numpy==1.26.3
+
+# Optional: If you want to use OpenAI instead of Ollama
+# openai==1.7.2
+
+# Optional: For better vector search
+# faiss-cpu==1.7.4

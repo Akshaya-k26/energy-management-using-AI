@@ -1,0 +1,10 @@
+Date: 2025-08-05
+Region: North
+Duration: 3 hours
+Cause: Equipment failure at substation
+Affected Customers: 15,000
+Start Time: 14:30
+End Time: 17:30
+Impact: High demand period affected
+Resolution: Backup transformer activated
+Status: Resolved

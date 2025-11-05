@@ -1,0 +1,10 @@
+Date: 2025-08-12
+Region: North
+Duration: 2 hours
+Cause: Transmission line maintenance
+Affected Customers: 8,500
+Start Time: 02:00
+End Time: 04:00
+Impact: Minimal - low demand period
+Resolution: Scheduled maintenance completed
+Status: Resolved
